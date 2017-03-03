@@ -1,6 +1,7 @@
 ## BDD
 
 This lesson should be taught using BDD.
+These steps should be written on the board before the first lab.
 
 So, for the GET Code-Along:
 
