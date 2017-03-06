@@ -17,6 +17,8 @@ So, for the GET Code-Along:
 1. Run curl request again
 1. See the error, write the model
 
+### Copying code demo
+Using a working example can be a great way to get what you want. I made sure everyone had their Atom search set to case-sensitive, and then demoed copying code and changing `Example` to `Book` using search and changing `example` to `book`. When doing copying for the model, I showed looking through the code I had copied, and removing anything that wasn't relevant to the book model that I was making. I think the focus on this made it clear that we have to be methodical everywhere, including in copying. 
 
 ## Middleware
 
